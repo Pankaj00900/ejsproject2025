@@ -1,0 +1,17 @@
+const Student = require('../models/Student');
+async function addStudent(req, res){
+    try{
+          console.log(req.body, 'req.body')
+          let student = new Student(req.body);
+          await student.save();
+          let students = await Student.find({});
+          res.render('studentlist', {
+            students: students
+          });
+    }catch(err){
+          console.log(err);
+    }
+}
+module.exports = {
+    addStudent,
+}

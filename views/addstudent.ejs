@@ -1,0 +1,49 @@
+<%- include('./base/header.ejs') %> 
+  <div class="container">
+    <div class="alert text-center bg-primary my-3" style="color:white">
+      <h4>Add Student</h4></div>
+
+  </div>
+  <div class="container">
+    <div class="row"><div class="col"></div>
+    <div  class="col">
+        <form action="/add/student" method="post">
+            <div>
+                <label for="" class="form-label">Roll No</label>
+                <input type="text" class="form-control" name="rollNo">
+            </div>
+            <div>
+                <label for="" class="form-label">Student Name</label>
+                <input type="text" class="form-control" name="studentName">
+            </div>
+            <div>
+                <label for="" class="form-label">Father Name</label>
+                <input type="text" class="form-control"  name="FatherName">
+            </div>
+             <div>
+                <label for="" class="form-label">Course</label>
+                <input type="text" class="form-control" name="course">
+            </div>
+             <div>
+                <label for="" class="form-label">Branch</label>
+                <input type="text" class="form-control" name="branch">
+            </div>
+              <div>
+                <label for="" class="form-label">Year of Admission</label>
+                <input type="text" class="form-control" name="yearOfAdmission ">
+            </div>
+            <div>
+                <input type="submit" name="" id="" value="Add Student" class="btn btn-danger w-100 my-3">
+
+            </div>
+            <div>
+             <!-- <a href="/"  class="btn btn-warning w-100 my-3">Login </a> -->
+            </div>
+            
+        </form>
+
+    </div>
+    <div class="col"></div>
+</div>
+  </div>
+<%- include('./base/header.ejs') %>
